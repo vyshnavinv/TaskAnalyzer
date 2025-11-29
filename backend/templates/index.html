@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Analyzer</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+
+    <h1>Task Analyzer</h1>
+
+    <textarea id="taskInput" placeholder="Enter tasks here..."></textarea>
+
+    <!-- Centered buttons -->
+    <div class="button-container">
+        <button class="analyze-btn" onclick="analyze()">Analyze Tasks</button>
+        <button class="suggest-btn" onclick="suggest()">Suggest Tasks</button>
+    </div>
+
+    <h2>Output:</h2>
+    <pre id="output"></pre>
+
+    <script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>
